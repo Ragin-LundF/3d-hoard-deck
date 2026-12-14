@@ -191,3 +191,6 @@ them in your slicer instead.
 ## Contributing
 
 Developer setup, architecture and conventions are in [docs/developer.md](docs/developer.md).
+
+## Links
+[![3d-hoard-deck on DevHunt](https://devhunt.org/badge/3d-hoard-deck.svg)](https://devhunt.org/tool/3d-hoard-deck)
